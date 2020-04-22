@@ -4,11 +4,17 @@
 ## Required software, images etc.
 
 VM image:....
+
 Configuration automation: SaltStack, Ansible,....
+
 Other infrastructure requirements (if any): scp, dns, ports etc.
+
 Fault injection: Chaos Jungle,..
+
 Application and Workflow: HTCondor, Pegasus, Test workflow.....
+
 Caching service:...
+
 Web server for workflow data:...
 
 
